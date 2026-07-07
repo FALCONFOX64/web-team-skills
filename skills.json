@@ -1,0 +1,20 @@
+{
+  "team": "Armor Ark Web Team",
+  "skills": [
+    {
+      "name": "High-Performance Visual Systems",
+      "description": "The Web Team designs and delivers visually striking interfaces that achieve exceptional speed and fluidity across all devices and network conditions. We combine advanced animation, responsive systems, and rigorous performance engineering to create engaging experiences that feel premium while consistently meeting top-tier Core Web Vitals benchmarks. Delivered on enterprise and consumer platforms where these capabilities increased user engagement by over 40% without sacrificing load performance.",
+      "tools": ["Figma", "Tailwind CSS", "GSAP / Framer Motion", "Next.js", "Lighthouse & Web Vitals", "Vercel Analytics"]
+    },
+    {
+      "name": "Intuitive Information Architecture",
+      "description": "The Web Team structures complex content and navigation into clear, accessible flows that minimize friction for every user. Through collaborative research, wireframing, and accessibility-first processes, we build seamless user journeys that scale from marketing sites to sophisticated web applications. Implemented across SaaS and media projects where refined architecture reduced bounce rates by 28% and improved task completion for both new and returning users.",
+      "tools": ["Figma", "Framer", "axe DevTools", "Storybook", "Miro", "WCAG 2.2 & ARIA practices"]
+    },
+    {
+      "name": "Cross-Audience Experience Design",
+      "description": "The Web Team bridges sophisticated technical requirements with intuitive interfaces that satisfy both engineering stakeholders and everyday users. We collaborate closely with development teams to translate complex system logic into delightful, brand-aligned experiences that maintain technical integrity while feeling simple on the surface. Delivered for fintech and AI platforms where this approach accelerated stakeholder buy-in and raised satisfaction scores across technical and non-technical audiences.",
+      "tools": ["Figma (Dev Mode)", "Next.js / React", "Framer", "Design tokens & component libraries", "UserTesting", "Linear & Notion"]
+    }
+  ]
+}
